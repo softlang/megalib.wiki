@@ -24,45 +24,45 @@ For the statements, it is important that anything has to be declared before it i
 
 * Subtyping : 	
 
-         Artifact < Entity
-		 ProgrammingLanguage < Language
+                 Artifact < Entity.
+		 ProgrammingLanguage < Language.
 
 * Instantiation: 	
 
-		 Controller : Artifact
-		 Java : ProgrammingLanguage
+		 Controller : Artifact.
+		 Java : ProgrammingLanguage.
 
 * Relation Declaration:
 
-		 partOf < Artifact # Artifact
-		 uses < Artifact # Language
+		 partOf < Artifact # Artifact.
+		 uses < Artifact # Language.
 
 * Relation Instantiation:	
 
-		 Controller partOf ControllerPackage
-         Controller uses Java
+		 Controller partOf ControllerPackage.
+                 Controller uses Java.
 
 * Links (for now only URLs are supported by the checker):		
 
-		 JavaFile1 = "http://softlang.org"
-		 JavaFile1 = "http://softlang.org"
+		 JavaFile1 = "http://softlang.org".
+		 JavaFile1 = "http://softlang.org".
 
-* Syntactic sugar in analogy to RDF Turtle syntax (four spaces after new line for an additional relationship):
+* Syntactic sugar in analogy to RDF Turtle syntax (';' as a sequence separator and '.' after any sequence):
 
-         JavaFile1 : Artifact
-             = "yourLink"
-             elementOf Java
-             manifestsAs File
-             hasRole Script
+         JavaFile1 : Artifact;
+             = "yourLink";
+             elementOf Java;
+             manifestsAs File;
+             hasRole Script.
 
 * Function Declaration:	
 
-		 functionA: Java -> SubJava # SubJava
-		 functionB: SubJava # Java -> Java # SubJava
-		 functionC: SubJava # Java -> SubJava
+		 functionA: Java -> SubJava # SubJava.
+		 functionB: SubJava # Java -> Java # SubJava.
+		 functionC: SubJava # Java -> SubJava.
 
 * Function Application:	
 
-		 functionA (JavaFile1) |-> (JavaFile2,JavaFile2)
-		 functionB (JavaFile2, JavaFile1) |-> (JavaFile1, JavaFile2)
-		 functionC (JavaFile2, JavaFile1) |-> JavaFile2
+		 functionA (JavaFile1) |-> (JavaFile2,JavaFile2).
+		 functionB (JavaFile2, JavaFile1) |-> (JavaFile1, JavaFile2).
+		 functionC (JavaFile2, JavaFile1) |-> JavaFile2.
