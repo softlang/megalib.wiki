@@ -7,5 +7,5 @@ This is a small guide on how to retrieve the model information, if you want to r
 
          ModelLoader ml = new ModelLoader(); //initializes the managing object
          ml.loadFile(path); //<path> has to be replaced by the filepath to your file 
-         MegaModel model = ml.getModel(); //returns the model with the dictionaries (no proper object model)
+         MegaModel model = ml.getModel(); //returns the model with the dictionaries
          model.getInstanceOfMap(); //All Getters should be self-explanatory
