@@ -1,5 +1,3 @@
-# Naming conventions
-
 If you want to write a technology model with MegaL we advise you to use the following naming conventions. 
 
 * You shouldn't use spaces or underscores in an entity's name and use camel-case instead. 
