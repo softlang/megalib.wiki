@@ -1,5 +1,4 @@
 # MegaL-Text
-* [About][home]
 * Language Description
   * [Concrete Syntax][cs]
   * [Constraints][wf]
