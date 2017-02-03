@@ -1,4 +1,4 @@
-The following constraints are validated in the checker.
+The following constraints are validated by the checker.
 
 ### Creation Time Constraints
 
