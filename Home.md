@@ -5,4 +5,4 @@ This project has three contributions.
 
 
 Several students contributed to the collection:
-Frederik Rüther
+* Frederik Rüther
