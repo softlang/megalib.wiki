@@ -1,5 +1,3 @@
-# Language Classification
-
 We do not intend to involve any kinds of natural languages into our technology models as this would make things more complicated. Every language we want to talk about is used in the context of software engineering. 
 
 ## Paradigm-based Classification
