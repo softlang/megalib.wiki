@@ -22,5 +22,5 @@
 [mo]: https://github.com/softlang/megalib/wiki/How-To-Load-A-Model
 [htm]: https://github.com/softlang/megalib/wiki/How-To-Megamodel
 [lc]: https://github.com/softlang/megalib/wiki/Language-Classification
-[cc]: https://github.com/softlang/megalib/wiki/Concept-Classification
+[cc]: https://github.com/softlang/megalib/wiki/Concept-based-Classification
 [cv]: https://github.com/softlang/megalib/wiki/Core-Vocabulary
