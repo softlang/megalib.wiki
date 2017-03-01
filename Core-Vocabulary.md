@@ -1,4 +1,3 @@
-# Core Vocabulary
 This page introduces the core subtypes of entities and their classifying and other relationships.
 
 ## Language
