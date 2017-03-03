@@ -25,7 +25,7 @@ Every artifact has a manifestation. The kind of manifestation is one of the foll
 
       Transient : Manifestation
 
-Most of the are self-explaining. A folder is a known kind of file that might contain one to many files. Sometimes, it is necessary to talk about a set of files - see _File+_- such that not every file has to be modeled separately. This set of files may be additionaly located together with other files in the same folder making a link more complicated. A single file is composed of possibly multiple snippets or _fragments_. A special kind of manifestation is _Transient_. A transient manifestation implies that this digital entity exists temporarily in certain states of a use case.
+Most of them are self-explanatory. A folder is a known kind of file that might contain one to many files. Sometimes, it is necessary to talk about a set of files - see _File+_- such that not every file has to be modeled separately. This set of files may be additionaly located together with other files in the same folder making a link more complicated. A single file is composed of possibly multiple snippets or _fragments_. A special kind of manifestation is _Transient_. A transient manifestation implies that this digital entity exists temporarily in certain states of a use case.
 
 ### hasRole
 
