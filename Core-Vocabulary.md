@@ -1,7 +1,9 @@
 This page introduces the core types and relations. Every thing that we want to talk about is a conceptual instance of the type _Entity_. 
 
 ## Language
-_Languages_ are sets composed of digital entities. The sets are defined by their concrete syntax, abstract syntax, well-formedness constraints and their semantics. For their detailled classification, refer to the page on 'Language Classification'.
+_Languages_ are sets composed of digital entities. The sets are defined by their concrete syntax, abstract syntax, well-formedness constraints and their semantics. Thus, we are only interested on those sets, where some defining artifact exists or where we know that a technology implements a function that has the capability of accepting and processing all digital entities in the language. We are not interested in talking about theoretical supersets holding elements of two languages.  
+
+For a detailled classification, refer to the page on 'Language Classification'.
 
 ## Artifact
 An _Artifact_ is a digital entity classified by the following main properties. Every artifact is an element of exactly one language. An _Artifact_ can have a certain _role_ in a setting. 
@@ -49,13 +51,30 @@ Parthood is an important relationship that is also addressed in various ways in 
 
 ### conformsTo
 
-### correspondsTo
+An artifact may offer a formal description of a language’s syntax and semantics. We introduce conformsTo to cover conformance of an artifact with a syntax definition (a ‘schema’) where syntax should be understood here in a broad sense. For instance, we also view types, as defined by type systems, as languages.
 
 ### represents
 
+Two artifacts of typically different languages represent the same data. Thus, the same data is just noted in an alternative and possibly structurally completely different way. For example, an object and a database entry may model the same entities, but if there is no detectable mapping schema for transformation one representation into the other, we can only speak of alternative representation.
+
+### correspondsTo
+
+Correspondence basically refines alternative representation. When stating that one artifact corresponds to the other, then the same data is noted in two different ways that are structurally similar to each other. They are only similar, since an impedance mismatch may exist. Still, the mapping rules can be detected. Correspondence is necessary when talking about mapping or modeling technologies, such as Hibernate and EMF.
+
 ## Function
 
+A _Function_ defines a mapping from some input (domain) languages to output (range) languages. In the following example, we define ANTLR's function "generateParser" that takes a grammar written in the .g4 format and produces a parser written in Java as output. The output cannot be any kind of Java element, but only the kind that is actually implemented.
+ 
+<img src="https://github.com/softlang/megalib/blob/master/docs/Functions.jpg" alt="func pic" width="400" height="200"/>
+
+        ANTLRJava subsetOf Java.
+        generateParser : G4 -> ANTLRJava.
+
 ### Function Application
+
+A _Function Application_ states a mapping (|->) from input artifacts to output artifacts. The input artifacts have to be elements of the domains and the output artifacts have to be elements of the ranges.
+
+        generateParser(megalibGrammar) |-> megalibParser.
 
 ## Technology
 
