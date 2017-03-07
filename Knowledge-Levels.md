@@ -21,7 +21,7 @@ Now any model for a single technology can reuse the existing core knowledge, but
          hasRole MdeMetamodel;
          partOf ?EMFApp.
 
-Such existential (or abstract) entities can only be introduced as instances of _System_, _Technology_, _Artifact_, _Language_ (those that depend on technologies or systems) and _Node_.
+Such existential (or abstract) entities can only be introduced as instances of _System_, _Technology_, _Artifact_, _Language_ (languages that only exist for single technologies or systems) and _Node_.
 
 ## Scenario Knowledge
 
