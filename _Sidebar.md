@@ -7,12 +7,12 @@
     * [Core-Vocabulary a.k.a. Prelude][cv]
     * [Language Classification][lc]
     * [Concept-based Classification][cc]
-  * [Naming Conventions][nc]
 * Checker How To's
   * [Use Checker][uc]
   * [Load A Model Object][mo]
-* Guides
+* Guidelines
   * [How To Megamodel][htm]
+  * [Naming Conventions][nc]
 
 [home]: https://github.com/softlang/megalib/wiki/Project-Megalib
 [cs]: https://github.com/softlang/megalib/wiki/Concrete-Syntax
