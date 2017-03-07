@@ -2,26 +2,20 @@ The following constraints are validated by the checker.
 
 ### Creation Time Constraints
 
-The following critical constraints are checked as the internal model is filled by the checker. They all focus on ordering constraints such that anything has to be declared before it is used.
+The following critical constraints are checked during the parsing process by the checker. The ANTLR based parser basically processes each line from start to end. Therefore, anything has to be declared before it is used. Whenever a critical constraint is violated, the parsing process stops and returns error messages. 
 
-* The right side of a subtyping declaration is a declared type or Entity.
-* Multiple inheritance is not enabled.
-
-* The left side of an instantiation is neither a declared type nor Entity.
+* The right side of a subtyping declaration is a declared type or 'Entity'.
+* Multiple inheritance is not allowed.
+* Any type only exists once.
+* Any entity only exists once.
+* Any relationship between two or more instances only exists once.
 * The right side of an instantiation is a declared type.
-* We do not allow entities to instantiate multiple types.
-
-* A relation declaration refers to types that are already declared.
-* A relation declaration does not appear more than once.
-
-* A relation instance does not appear more than once.
+* The left side of an instantiation is neither a declared type nor 'Entity'.
+* An entity cannot be instance of multiple types.
+* Every relation declaration refers to types that are already declared.
 * A relation instance has to fit to exactly one declaration.
 * The left and right side of a relation instance have to be declared instances.
-
-* A function has only one declaration. Overloading is not enabled.
-* The domains and ranges of a function are declared language instances.
-
-* A function application exists only once.
+* The domains and ranges of a function are declared instances of _Language_.
 * A function application fits to a declaration such that the input instances are declared elements of the (subset of) domains and the output instances are declared element of the (subset of) ranges.
 
 ### Well-Formedness Constraints
