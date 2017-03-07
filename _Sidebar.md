@@ -1,5 +1,6 @@
 # MegaL-Text
 * Language Description
+  * [Knowledge Levels][kl]
   * [Concrete Syntax][cs]
   * [Constraints][wf]
   * [Semantics][sem]
