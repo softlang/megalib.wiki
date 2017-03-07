@@ -4,7 +4,7 @@ For a detailled syntax definition see the ANTLR grammar 'Megalib.g4' and the exa
 
 ### Modularization
 	
-* Any technology model written in MegaL can optionally be organized in multiple modules. In this case every .megal-file that represents a module starts with a declared name.
+* Any technology model written in MegaL should be organized in multiple modules. In this case every .megal-file that represents a module starts with a declared name.
                         
          module rubyOnRails.ActiveRecord
 			
