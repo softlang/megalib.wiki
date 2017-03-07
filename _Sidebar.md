@@ -25,3 +25,4 @@
 [lc]: https://github.com/softlang/megalib/wiki/Language-Classification
 [cc]: https://github.com/softlang/megalib/wiki/Concept-based-Classification
 [cv]: https://github.com/softlang/megalib/wiki/Core-Vocabulary
+[kl]: https://github.com/softlang/megalib/wiki/Knowledge-Levels
