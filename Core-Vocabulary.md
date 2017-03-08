@@ -3,7 +3,7 @@ This page introduces the core types and relations. Every thing that we want to t
 ## Language
 _Languages_ are sets composed of digital entities. The sets are defined by their concrete syntax, abstract syntax, well-formedness constraints and their semantics. Thus, we are only interested on those sets, where some defining artifact exists or where we know that a technology implements a function that has the capability of accepting and processing all digital entities in the language. We are not interested in talking about theoretical supersets holding elements of two languages.  
 
-For a detailled classification, refer to the page on 'Language Classification'.
+For a detailled classification, refer to the [Language Classification](Language-Classification).
 
 ## Artifact
 An _Artifact_ is a digital entity classified by the following main properties. Every artifact is an element of exactly one language. An _Artifact_ can have a certain _role_ in a setting. 
