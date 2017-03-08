@@ -53,13 +53,19 @@ Parthood is an important relationship that is also addressed in various ways in 
 
 An artifact may offer a formal description of a language’s syntax and semantics. We introduce conformsTo to cover conformance of an artifact with a syntax definition (a ‘schema’) where syntax should be understood here in a broad sense. For instance, we also view types, as defined by type systems, as languages.
 
+        conformsTo < Artifact # Artifact
+
 ### represents
 
 Two artifacts of typically different languages represent the same data. Thus, the same data is just noted in an alternative and possibly structurally completely different way. For example, an object and a database entry may model the same entities, but if there is no detectable mapping schema for transformation one representation into the other, we can only speak of alternative representation.
 
+        represents < Artifact # Artifact
+
 ### correspondsTo
 
 Correspondence basically refines alternative representation. When stating that one artifact corresponds to the other, then the same data is noted in two different ways that are structurally similar to each other. They are only similar, since an impedance mismatch may exist. Still, the mapping rules can be detected. Correspondence is necessary when talking about mapping or modeling technologies, such as Hibernate and EMF.
+
+        correspondsTo < Artifact # Artifact
 
 ## Function
 
