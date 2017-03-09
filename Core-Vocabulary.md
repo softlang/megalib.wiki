@@ -84,6 +84,14 @@ A _Function Application_ states a mapping (|->) from input artifacts to output a
 
 ## Technology
 
+Technologies,  e.g.,  frameworks  and  libraries,  provide  functionality  meant  to  be  reused  in  different settings possibly several times. Technologies can be classified by the following questions: Does it provide code that can be reused in one's own code? Does it only provide programs that can be executed? Is it a part of another composed technology from the beginning? Or is it an extension to the software technology? We distinguish five main kinds of technologies.
+
+1. **Software**: All kinds of reusable programs that can only be executed.
+2. **Library**: All kinds of technologies that provide reusable code and do not have any executable parts.
+3. **Framework**: All kinds of technologes that provide library functionality as well as executable parts. Most times, frameworks provide some form of source code generation.
+4. **Component**: Technologies may be essential parts of other complex composite technologies.
+5. **Plugin**: Technologies may extend the functionality of an existing technology such that they are added as an integral part at a later point.
+
 ### implements
 
 ### uses
