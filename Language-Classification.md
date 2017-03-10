@@ -1,4 +1,4 @@
-We do not intend to involve any kinds of natural languages into our technology models as this would make things more complicated. Every language we want to talk about is used in the context of software engineering. 
+We do not intend to involve any kinds of natural languages into our technology models as this would make properties not verifyable in some cases. Every language we want to talk about is used in the context of software engineering and we can show that there either exists some artifact that defines it or some technology implements it.
 
 ## Paradigm-based Classification
 
