@@ -50,8 +50,8 @@ Parthood is an important relationship that is also addressed in various ways in 
       5.) partOf < System # System
 
 1.) An artifact can be part of another artifact. For example, an artifact that _manifests as_ a _fragment_ can be part of an artifact that _manifests as_ a _file_.
-2.) An artifact can be part of a system. So, whenever you write an application any source file is part of the whole.
-3.) An artifact can be part of a technology. The necessity for expressing this parthood is not obvious. It is basically a shortcut for saying that the artifact is a part of the deployed version of the technology. Remember that an entity of type _Technology_ is conceptual and not digital!
+2.) An artifact can be part of a [system](Core-Vocabulary#system). So, whenever you write an application any source file is part of the whole.
+3.) An artifact can be part of a [technology](Core-Vocabulary#technology). The necessity for expressing this parthood is not obvious. It is basically a shortcut for saying that the artifact is a part of the deployed version of the technology. Remember that an entity of type _Technology_ is conceptual and not digital!
 4.) Many times, you do not want to speak about a whole technology, but about its components. An explanation that refers to existing components is more clear than always relating to the technology as a whole, whenever components can be identified.
 5.) The same goes for systems. Any conceptual whole that is deployed as a set of artifacts can be explained by referring to its separate parts.
 
@@ -147,18 +147,42 @@ Complementarily, it a technology can belong to a solution space.
 
 To explain the relationship _bridgesTo_ we have to take a look again at [_correspondsTo_](Core-Vocabulary#correspondsto). There, we stated that two artifacts that hold the same data may be structurally similar but are elements of two different languages. This typically happens when do _space traveling_. Typically a technology may create a bridge from one technological space to another. For example, in JAXB you actually want to travel from your technological space _JavaWare_ to the space _XMLWare_ to profit from some benefits in that space. With JAXB, you can map JVM objects to XML objects. Thus, JAXB _bridgesTo_ XMLWare_ and itself belongs to _JavaWare_.
 
-          bridgesTo < Technology # TechnologySpace
+        bridgesTo < Technology # TechnologySpace
 
 ### managedBy
 
-### deployedAs
+Any technology's implementation may be managed in some repository. Right now, a repository is a role for an addressable artifact that is deployed locally or on the web.
 
-### partOf
+        managedBy < Technology # Artifact
+
+### Deployment
+
+Any technology is deployed as a set of artifacts as soon as it is used. For example, Java libraries are typically deployed as some .jar Files at the local file system. The previous sentence already holds two pieces of information. Technologies are _deployed as_ artifacts. Such artifacts are _deployed at_ some local file system. The local computer is a node that is addressable through an IP or MAC address.
+
+        deployedAs < Technology # Artifact
+        Node < Entity
+        deployedAt < Artifact # Node
 
 ## System
 
-### uses
+At last, we want to capture a whole use case context as a _system_. Such systems may hold professionally coordinated sets of data, in which case we call them _Application_. In other cases the sets of data may only be managed by the user, in which case we call them _UserFiles_.
+        
+        Application < System
+        UserFiles < System
 
 ### reuses
 
-### partOf
+In the optimistic scenario any kind of software you write is actually reused. An application you write would already reuse technology or other systems. Further, technologies may already reuse existing solutions in the form of other technologies. For example, Xtext reuses ANTLR underneath, but hides its low level complexities.
+
+        reuses < System # System
+        reuses < System # Technology
+        reuses < Technology # Technology
+
+### uses
+
+Not only technical solutions are used again. Conceptual solutions are used by systems as well to profit from best practice, especially when relying on technologies that already facilitate such usage.
+
+        uses < System # DesignPattern
+        uses < System # ArchitecturalPattern
+        uses < System # AbstractProcess
+        uses < System # Construct
