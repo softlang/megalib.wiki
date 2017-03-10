@@ -5,6 +5,12 @@ _Languages_ are sets composed of digital entities. The sets are defined by their
 
 For a detailled classification, refer to the [Language Classification](Language-Classification).
 
+## Concept
+
+In _MegaL_ we are not only interested in digital entities. We focus on relating software concepts to physical addressable entities. Thus, we identified several different kinds of software concepts. 
+
+The detailled classification is presented at [Concept Classification](Concept-Classification).
+
 ## Artifact
 An _Artifact_ is a digital entity classified by the following main properties. Every artifact is an element of exactly one language. An _Artifact_ can have a certain _role_ in a setting. 
 
@@ -99,17 +105,49 @@ A technology/system can implement a function. Thus it realizes the defined mappi
         implements < Technology # Function
         implements < System # Function
 
+A technology may further implement a language such that it provides capabilities to process any digital entities that are element of the language.
+
+        implements < Technology
+
 ### uses
 
-### reuses
+A technology can follow the abstract instructions of software concepts in terms of usage. It may use a _design_ or _architectural pattern_ in its own realization. 
+
+        uses < Technology # DesignPattern
+        uses < Technology # ArchitecturalPattern
+
+Further, it could realize common _processes_ itself, such as parsing or serialization.
+
+        uses < Technology # AbstractProcess
+
+At last, it may realize certain conceptual constellations of artifacts that we call _Constructs_. The meaning of _Constructs_ goes beyond that of a _design pattern_. It does not only have implications on the structural relationship, but also on the functionality that is provided when following conceptual constructs.
+
+        uses < Technology # Construct
 
 ### facilitates
 
+Technologies sometimes do not realize concepts, but provide support such that you can use a software concept in your own system. Here, we speak of a 'deferred usage' or _facilitation_. Thus, if the technology is correctly used by a system, then the concepts that are facilitated are used by the system.
+
+        facilitates < Technology # DesignPattern
+        facilitates < Technology # ArchitecturalPattern
+        facilitates < Technology # AbstractProcess
+        facilitates < Technology # Construct
+
 ### supports
 
-### belongsTo
+As described in [Concept Classification](Concept-Classification) we can identify problem spaces and solution spaces when looking at calls for papers or certain community web resources. A technology can concretely provide _supporting_ functionality for such a problem space.
+ 
+        supports < Technology # ProgrammingDomain 
+
+Complementarily, it a technology can belong to a solution space.
+
+        belongsTo < Technology # TechnologySpace
 
 ### bridgesTo
+
+To explain the relationship _bridgesTo_ we have to take a look again at [_correspondsTo_](Core-Vocabulary#correspondsTo). There, we stated that two artifacts that hold the same data may be structurally similar but are elements of two different languages. This typically happens when do _space traveling_. Typically a technology may create a bridge from one technological space to another. For example, in JAXB you actually want to travel from your technological space _JavaWare_ to the space _XMLWare_ to profit from some benefits in that space. With JAXB, you can map JVM objects to XML objects. Thus, JAXB _bridgesTo_ XMLWare_ and itself belongs to _JavaWare_.
+
+          bridgesTo < Technology # TechnologySpace
 
 ### managedBy
 
