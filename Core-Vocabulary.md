@@ -145,7 +145,7 @@ Complementarily, it a technology can belong to a solution space.
 
 ### bridgesTo
 
-To explain the relationship _bridgesTo_ we have to take a look again at [_correspondsTo_](Core-Vocabulary#correspondsTo). There, we stated that two artifacts that hold the same data may be structurally similar but are elements of two different languages. This typically happens when do _space traveling_. Typically a technology may create a bridge from one technological space to another. For example, in JAXB you actually want to travel from your technological space _JavaWare_ to the space _XMLWare_ to profit from some benefits in that space. With JAXB, you can map JVM objects to XML objects. Thus, JAXB _bridgesTo_ XMLWare_ and itself belongs to _JavaWare_.
+To explain the relationship _bridgesTo_ we have to take a look again at [_correspondsTo_](Core-Vocabulary#correspondsto). There, we stated that two artifacts that hold the same data may be structurally similar but are elements of two different languages. This typically happens when do _space traveling_. Typically a technology may create a bridge from one technological space to another. For example, in JAXB you actually want to travel from your technological space _JavaWare_ to the space _XMLWare_ to profit from some benefits in that space. With JAXB, you can map JVM objects to XML objects. Thus, JAXB _bridgesTo_ XMLWare_ and itself belongs to _JavaWare_.
 
           bridgesTo < Technology # TechnologySpace
 
