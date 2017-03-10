@@ -94,6 +94,11 @@ Technologies,  e.g.,  frameworks  and  libraries,  provide  functionality  meant
 
 ### implements
 
+A technology/system can implement a function. Thus it realizes the defined mapping from domain languages to range languages.
+
+        implements < Technology # Function
+        implements < System # Function
+
 ### uses
 
 ### reuses
