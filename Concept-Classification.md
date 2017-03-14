@@ -13,4 +13,10 @@ In our technology models we want to relate to existing concepts and known termin
 * All programming languages are typically classified by a *Paradigm*. A paradigm is a certain way of thinking that has implications on language semantics, available language constructs and usage benefits. For example, Object-oriented programming implies the existence of objects as roles and object graphs as constructs that have to be involved in the language semantics. It is supposed to be an intuitive way of thinking such that every thing can be formalized as an object.
 
 
-## Relations between concept types
+## Relations between Concepts
+
+* _Design Pattern_ and _Architectural Pattern_ provide structural relationships between structural conceptual parts or so called 'participants'. Such parts are essentially given a certain terminology that are essentially _Roles_. Thus, we can say that a role may be _participantOf_ a design or architectural pattern.
+* aspectOf
+* refines
+* subspaceOf
+* subdomainOf
