@@ -1,8 +1,10 @@
-In our technology models we want to relate to existing concepts and known terminology. The following kinds of software concepts were identified up until now.
+In our technology models we want to relate to existing concepts denoted by common terminology. 
 
 <img src="https://github.com/softlang/megalib/blob/master/docs/ConceptRelations.jpg" alt="func pic"/>
 
 ## Concept types
+
+The following kinds of software concepts were identified up until now.
 
 * A *Programming Domain* is a *'problem space'* corresponding to a field of study that defines common requirements, problems, terminology and ways for technologies or languages to support it (e.g., ModelDrivenEngineering or Metaprogramming).
 * A *Technology Space* is a *'solution space'* corresponding to a field of study that is strongly related to a single instance of the following types: Technology, Language, Role, Construct, AbstractProcess and Paradigm. It contains software languages, programming tools such as IDEs, technologies, knowledge corpora, conferences and communities.
