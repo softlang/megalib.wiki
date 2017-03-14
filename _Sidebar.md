@@ -6,7 +6,7 @@
   * [Semantics][sem]
     * [Core-Vocabulary a.k.a. Prelude][cv]
     * [Language Classification][lc]
-    * [Concept-based Classification][cc]
+    * [Concept Classification][cc]
 * Checker How To's
   * [Use Checker][uc]
   * [Load A Model Object][mo]
@@ -23,6 +23,6 @@
 [mo]: https://github.com/softlang/megalib/wiki/How-To-Load-A-Model
 [htm]: https://github.com/softlang/megalib/wiki/How-To-Megamodel
 [lc]: https://github.com/softlang/megalib/wiki/Language-Classification
-[cc]: https://github.com/softlang/megalib/wiki/Concept-based-Classification
+[cc]: https://github.com/softlang/megalib/wiki/Concept-Classification
 [cv]: https://github.com/softlang/megalib/wiki/Core-Vocabulary
 [kl]: https://github.com/softlang/megalib/wiki/Knowledge-Levels
