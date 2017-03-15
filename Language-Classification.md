@@ -17,16 +17,16 @@ In the past, there have been many approaches on how to classify programming lang
 
 Shilov et al. suggest a classification by the **purpose** of a language. Every language has an original intended purpose. This shall prevent us from stating that LaTeX is a programming language just because you can write small programs with it that assist in retrieving a nicely looking document. The original intention stays to write documents with it that classifies it as a _DocumentLanguage_. We propose the following list of purpose based classifiers.
 
-* **ProgrammingLanguage**: A language that is turing complete and specifically intended to write [programs](https://en.wikipedia.org/wiki/Computer_program) with.
+* **ProgrammingLanguage**: A language intended to write [programs](https://en.wikipedia.org/wiki/Computer_program) with.
 * **DocumentLanguage**: A language that shall be used to create [documents](https://en.wikipedia.org/wiki/Document) with. Most textual document languages are structured through markup. Thus, we say that most languages that are classified mainly as markup languages should be classified as document languages.
 * **DataExchangeLanguage**: Languages such as _XML_ or _JSON_ are used mainly for the purpose of [data exchange](https://en.wikipedia.org/wiki/Data_exchange) between separate or even distributed systems.
-* **TransformationLanguage**: Languages such as _ATL_ or _XSLT_ are used to write down the rules of data transformations, such as [_CRUD_](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete).
-* **QueryLanguage**:
-* **StylesheetLanguage**:
-* **GrammarLanguage**:
-* **SchemaLanguage**:
-* **CommandLineLanguage**:
-* **ModelingLanguage**:
+* **TransformationLanguage**: Languages such as _ATL_, _XSLT_ or _SQL_ (in the sense of [_inserts, updates_ and _deletes_](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete)) are used to write down the rules of transformations. 
+* **QueryLanguage**: Languages can be used to write down queries as simple or complex [read statements](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete). Queries can be posed to databases or models, etc..
+* **StylesheetLanguage**: Languages can be specifically intended for writing stylesheets, e.g., CSS. Such stylesheets relate to a document and describe how it is presented.
+* **GrammarLanguage**: Such languages offer vocabulary for writting down the [grammar](https://en.wikipedia.org/wiki/Formal_grammar) of a language. Thus, they define what kind of textual or visual (see graph grammars) syntactic elements exist. 
+* **SchemaLanguage**: It is a language to formulate a [data model](https://en.wikipedia.org/wiki/Data_model) that structures the kind of data that can exist and how it can (has to) be interrelated.
+* **CommandLineLanguage**: Commands for a [command line interface](https://en.wikipedia.org/wiki/Command-line_interface) also follow a syntactic definition. Many times, there may not be a grammar that defines the syntax. A composed technology may implement it instead.
+* **ModelLanguage**: 
 * **MachineLanguage**:
 * **AssemblyLanguage**:
 * **ConfigurationLanguage**:
