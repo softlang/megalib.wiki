@@ -3,7 +3,7 @@
   * [Knowledge Levels][kl]
   * [Concrete Syntax][cs]
   * [Constraints][wf]
-  * [Semantics][sem]
+  * Semantics
     * [Prelude][cv]
     * [Language][lc]
     * [Concept][cc]
