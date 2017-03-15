@@ -4,9 +4,9 @@
   * [Concrete Syntax][cs]
   * [Constraints][wf]
   * [Semantics][sem]
-    * [Core-Vocabulary a.k.a. Prelude][cv]
-    * [Language Classification][lc]
-    * [Concept Classification][cc]
+    * [Prelude][cv]
+    * [Language][lc]
+    * [Concept][cc]
 * Checker How To's
   * [Use Checker][uc]
   * [Load A Model Object][mo]
