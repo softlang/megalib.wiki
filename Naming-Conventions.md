@@ -14,4 +14,4 @@ If you want to write a technology model with MegaL we advise you to use the foll
 * Any function's name may relate to language, if it helps with distinguishing functions, such as 'parseXML'.
 * If a language does not have any name, 
  * you can relate to the implementing technology and the language's superset '`<technology><superset>`', e.g., 'ANTLRJava'.
- * you can relate to the superset and use 'Custom', e.g. 'CustomXMI'.
+ * For a possible language subset that is a DSL you can relate to the superset '`?DSL<superset>`', e.g., '?DSLXMI'.
