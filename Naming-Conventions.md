@@ -13,5 +13,5 @@ If you want to write a technology model with MegaL we advise you to use the foll
   * An abstract artifact's name should not start with 'a' (as the indefinete article) or 'my'.
 * Any function's name may relate to language, if it helps with distinguishing functions, such as 'parseXML'.
 * If a language does not have any name ... 
- * you can relate to the implementing technology and the language's superset '`<technology><superset>`', e.g., 'ANTLRJava'.
- * and is a DSL, you can relate to any existing superset '`?DSL<superset>`', e.g., '?DSLXMI'.
+  * you can relate to the implementing technology and the language's superset '`<technology><superset>`', e.g., 'ANTLRJava'.
+  * you can relate to any existing superset '`<name><superset>`', e.g., '?DSLXMI' or 'FSMLXML', or provide an original name.
