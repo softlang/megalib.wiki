@@ -21,31 +21,25 @@ Shilov et al. suggest a classification by the **purpose** of a language. Every l
 * **AssemblyLanguage**: A language intended to write [assembly code](https://en.wikipedia.org/wiki/Assembly_language) with that is processed by an assembler.
 * **MachineLanguage**: A language intended to write [machine code](https://en.wikipedia.org/wiki/Machine_code) with that can be interpreted by hardware.
 * **CommandLineLanguage**: Such languages consist of statements that can only be posed in a [command line interface](https://en.wikipedia.org/wiki/Command-line_interface). Many times, there may not be a grammar file that defines the syntax. A technology may directly implement it instead.
-
+* **BuildScriptLanguage**: A language to write programs that manage the [software build](https://en.wikipedia.org/wiki/Software_build), e.g., [Maven](https://en.wikipedia.org/wiki/Apache_Maven).
 * **DocumentLanguage**: A language that shall be used to create [documents](https://en.wikipedia.org/wiki/Document) with. Most textual document languages are structured through markup. Thus, we say that most languages that are classified mainly as markup languages should be classified as document languages.
 * **StylesheetLanguage**: Languages can be specifically intended for writing [stylesheets](https://en.wikipedia.org/wiki/Style_sheet_language), e.g., [CSS](https://en.wikipedia.org/wiki/Cascading_Style_Sheets). Such stylesheets relate to a document and describe how it is presented.
 * **DataExchangeLanguage**: Languages such as _XML_ or _JSON_ are used mainly for the purpose of [data exchange](https://en.wikipedia.org/wiki/Data_exchange) between separate or even distributed systems.
-* **KnowledgeRepresentationLanguage**: A language that is used to persist [knowledge](https://en.wikipedia.org/wiki/Category:Knowledge_representation_languages) typically using a controlled vocabulary, e.g., [RDF](https://en.wikipedia.org/wiki/Resource_Description_Framework) or [OWL](https://en.wikipedia.org/wiki/Web_Ontology_Language).
+* **KnowledgeRepresentationLanguage**: A language that is used to persist [knowledge](https://en.wikipedia.org/wiki/Category:Knowledge_representation_languages), typically using a controlled vocabulary, e.g., [RDF](https://en.wikipedia.org/wiki/Resource_Description_Framework) or [OWL](https://en.wikipedia.org/wiki/Web_Ontology_Language).
 * **SchemaLanguage**: It is a language to formulate a [data model](https://en.wikipedia.org/wiki/Data_model) that structures the kind of data that can exist and how it can (has to) be interrelated.
-
-* **TransformationLanguage**: Languages such as _ATL_, _XSLT_ or _SQL_ (in the sense of [_inserts, updates_ and _deletes_](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete)) are used to write down the rules of transformations. 
+* **TransformationLanguage**: Languages such as _ATL_, _XSLT_ or _DML_ are used to program rules of [transformations](https://101companies.org/wiki/Transformation). 
 * **QueryLanguage**: Languages can be used to write down queries as simple or complex [read statements](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete). Queries can be posed to databases or models, etc..
-
 * **GrammarLanguage**: Such languages offer vocabulary for writting down the [grammar](https://en.wikipedia.org/wiki/Formal_grammar) of a language. Thus, they define what kind of textual or visual (see graph grammars) syntactic elements exist. 
-* **TemplateLanguage**:
-
-* **SoftwareDesignLanguage**: 
-* **ConfigurationLanguage**:
-* **BuildScriptLanguage **:
-* **ReferenceLanguage**:
-* **MessageLanguage**: ?????
-* **KnowledgeRepresentationLanguage**: ?????
-* **ValueLanguage**:
-* **ContainerLanguage**:
-* **DatabaseLanguage**:
-* **TemplateLanguage**:
-* **LogLanguage**:
-* **GraphicsLanguage**:
+* **TemplateLanguage**: A language that can be used to write [templates](https://en.wikipedia.org/wiki/Template_processor).
+* **SoftwareDesignLanguage**: A language to desribe and/or prescribe the [design of a software](https://en.wikipedia.org/wiki/Software_design).
+* **ConfigurationLanguage**: A language to encode some simple setting properties in a [configuration file](https://en.wikipedia.org/wiki/Configuration_file).
+* **LogLanguage**: A text-based language in which [logs](https://en.wikipedia.org/wiki/Logfile) are persisted.
+* **ReferenceLanguage**: A text-based language to encode [references](https://en.wikipedia.org/wiki/Reference_(computer_science)), such as [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier).
+* **MessageLanguage**: A language used for communication between programs through [messages](https://en.wikipedia.org/wiki/Messages_(software)) that could typically be found in distributed systems, e.g. [HTTP-requests](https://de.wikipedia.org/wiki/Hypertext_Transfer_Protocol#HTTP-Anfragemethoden) or messages used by [JMS](https://de.wikipedia.org/wiki/Java_Message_Service).
+* **ValueLanguage**: Such languages encode any kind of [data at runtime](https://en.wikipedia.org/wiki/Value_(computer_science)) that can only be seen through a program.
+* **ContainerLanguage**: A fileformat to encode [file containers](https://en.wikipedia.org/wiki/Digital_container_format) that are typically compressed, such as .zip or .7z.
+* **DatabaseLanguage**: A fileformat to encode a [database](https://en.wikipedia.org/wiki/Database) that is typically in a binary format to persist large amounts of data.
+* **GraphicsLanguage**: A fileformat to encode rendered [graphics](https://en.wikipedia.org/wiki/Graphics) on a screen.
 
 ### Relationships between Languages
 
