@@ -32,12 +32,11 @@ Shilov et al. suggest a classification by the **purpose** of a language. Every l
 * **QueryLanguage**: Languages can be used to write down queries as simple or complex [read statements](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete). Queries can be posed to databases or models, etc..
 
 * **GrammarLanguage**: Such languages offer vocabulary for writting down the [grammar](https://en.wikipedia.org/wiki/Formal_grammar) of a language. Thus, they define what kind of textual or visual (see graph grammars) syntactic elements exist. 
+* **TemplateLanguage**:
 
-* **ModelLanguage**: 
-* **MachineLanguage**:
-* **AssemblyLanguage**:
+* **SoftwareDesignLanguage**: 
 * **ConfigurationLanguage**:
-* **BuildLanguage**:
+* **BuildScriptLanguage **:
 * **ReferenceLanguage**:
 * **MessageLanguage**: ?????
 * **KnowledgeRepresentationLanguage**: ?????
@@ -45,8 +44,10 @@ Shilov et al. suggest a classification by the **purpose** of a language. Every l
 * **ContainerLanguage**:
 * **DatabaseLanguage**:
 * **TemplateLanguage**:
-* **LoggingLanguage**:
+* **LogLanguage**:
+* **GraphicsLanguage**:
 
 ### Relationships between Languages
 
-* subsetOf: In some cases we only speak of specific subsets of a language. For example, ANTLR does not produce any kind of Java code, but only a specific subset. Having to name a defining artifact or implementing technology prevents us from talking about arbitrary language subsets.
+* subsetOf: In some cases, we only speak of specific subsets of a language. For example, ANTLR does not produce any kind of Java code, but only a specific subset. Having to name a defining artifact or implementing technology prevents us from talking about arbitrary language subsets.
+* embeddedInto: When programming in a higher level language, on might want to still rely on language constructs from other languages. To still achieve this, one [embeds](https://wiki.haskell.org/Embedded_domain_specific_language) language constructs from some DSL into the higher language.
