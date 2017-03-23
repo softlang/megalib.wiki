@@ -41,7 +41,7 @@ Shilov et al. suggest a classification by the **purpose** of a language. Every l
 * **DatabaseLanguage**: A fileformat to encode a [database](https://en.wikipedia.org/wiki/Database) that is typically in a binary format to persist large amounts of data.
 * **GraphicsLanguage**: A fileformat to encode rendered [graphics](https://en.wikipedia.org/wiki/Graphics) on a screen.
 
-### Relationships between Languages
+## Relationships between Languages
 
 * **subsetOf**: In some cases, we only speak of specific subsets of a language. For example, ANTLR does not produce any kind of Java code, but only a specific subset. Having to name a defining artifact or implementing technology prevents us from talking about arbitrary language subsets.
 * **embeddedInto**: When programming in a higher level language, one might want to still rely on language constructs from other languages. To still achieve this, one [embeds](https://wiki.haskell.org/Embedded_domain_specific_language) language constructs from some DSL into the higher language.
