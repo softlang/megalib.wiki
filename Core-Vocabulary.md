@@ -7,7 +7,7 @@ For a detailled classification, refer to the [Language Classification](Language-
 
 ## Concept
 
-In _MegaL_ we are not only interested in digital entities. We focus on relating software concepts to physical addressable entities. Thus, we identified several different kinds of software concepts. 
+In _MegaL_ we are not only interested in digital entities. We focus on relating software concepts to physical addressable entities. Thus, we identified the following kinds of software concepts: _ProgrammingDomain_, _TechnologySpace_, _DesignPattern_, _ArchitecturalPattern_, _Role_, _Construct_, _AbstractProcess_, _Paradigm_.
 
 The detailled classification is presented at [Concept Classification](Concept-Classification).
 
