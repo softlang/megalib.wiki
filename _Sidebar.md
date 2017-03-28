@@ -5,6 +5,7 @@
   * [Constraints][wf]
   * Semantics
     * [Prelude][cv]
+    * [Technology][tc]
     * [Language][lc]
     * [Concept][cc]
 * Checker How To's
@@ -24,5 +25,6 @@
 [htm]: https://github.com/softlang/megalib/wiki/How-To-Megamodel
 [lc]: https://github.com/softlang/megalib/wiki/Language-Classification
 [cc]: https://github.com/softlang/megalib/wiki/Concept-Classification
+[tc]: https://github.com/softlang/megalib/wiki/Technology-Classification
 [cv]: https://github.com/softlang/megalib/wiki/Core-Vocabulary
 [kl]: https://github.com/softlang/megalib/wiki/Knowledge-Levels
