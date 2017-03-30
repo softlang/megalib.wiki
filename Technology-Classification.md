@@ -1,16 +1,16 @@
-A software **system** is an environment that consists of technological components and artifacts related to common tasks in software engineering. **Technologies**,  e.g.,  frameworks  and  libraries, are reusable third party software systems that provide  functionality  meant  to  be  reused  in  different systems possibly several times. We try to put the commonly known kinds of technologies into a taxonomy and extend this basic taxonomy in our Prelude by more concrete classifiers such as _IDE_.
+A software [**system**](https://en.wikipedia.org/wiki/Software_system) is the environment of a software engineering task. It consists of a number of separate technologies and artifacts, which are used to set up other programs and documentation. [**Technologies**](https://en.wikipedia.org/wiki/Information_technology),  e.g.,  frameworks  and  libraries, are reusable [third party software systems](https://en.wikipedia.org/wiki/Third-party_software_component) that provide  functionality  meant  to  be  used  in  different systems possibly several times. We try to put the commonly known kinds of technologies into a taxonomy and extend this basic taxonomy in our Prelude by more concrete classifiers, such as _IDE_.
 
+<img src="https://github.com/softlang/megalib/blob/master/docs/Technology.jpg" alt="func pic"/>
 
-1. **Application**:
-2. **SoftwareSuite**: 
-3. **Platform**:
-4. **Library**: 
-5. **Plugin**:Technologies may extend the functionality of an existing technology such that they are added as an integral part at a later point.
-6. **Framework**: 
-7. **Service**:
-8. **Project**:
-9. **UserFiles**:
+1. **Application**: An [application](https://en.wikipedia.org/wiki/Application_software) is reusable in the sense of executing it in various contexts, e.g., Microsoft Office or any compiler.
+2. **Platform**: A [platform](https://en.wikipedia.org/wiki/Computing_platform) provides tool support for processing languages, e.g., the [Java platform](https://en.wikipedia.org/wiki/Java_(software_platform)).
+3. **Library**: A library contains reusable code that has to be called from ones own code, e.g., [Java Swing](https://en.wikipedia.org/wiki/Swing_(Java)) as a whole.
+4. **API**: An API provides an abstraction layer of another technology, e.g., [Java Swing's](https://en.wikipedia.org/wiki/Swing_(Java)) JFrame class is an API to GUI frames.
+5. **Framework**: A [framework](https://en.wikipedia.org/wiki/Software_framework) is used to generate incomplete software, where specific functionality still has to be added by the user.
+6. **Plugin**: [Plugins](https://en.wikipedia.org/wiki/Plug-in_(computing)) may extend the functionality of an existing technology such that they are added as an integral part at a later point.
+7. **Service**: A service provides very specific reusable functionality in conforming to the [SOA](https://en.wikipedia.org/wiki/Service-oriented_architecture). It can be used by multiple clients. An example here can be found in [Scopevisio](https://www.scopevisio.com)'s architecture.
 
+Other classifiers that may be considered in the future are _interactive_ vs _batch_, _Desktop_ vs _Mobile_ vs _Web_ and _distributed_ vs _non-distributed_.
 ### implements
 
 A system can implement a function. Thus it realizes the defined mapping from domain languages to range languages.
