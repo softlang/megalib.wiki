@@ -1,4 +1,4 @@
-Let us start with a very basic thought. If we want to model a technology, what kind of knowledge can be reused? And what kind of knowledge is reusable when we switch to modeling a use case scenario (e.g., an application that uses the technology)?
+Let us start with a very basic thought. If we want to model a technology, what kind of knowledge can be reused? And what kind of knowledge is reusable when we switch to modeling a system (e.g., a project that uses the technology)?
 
 <img src="https://github.com/softlang/megalib/blob/master/docs/KnowledgeLevels.jpg" alt="func pic" />
 
