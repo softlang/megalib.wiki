@@ -24,15 +24,20 @@ Anything has to be declared before it is used. Thus, the order of the statements
 		 Controller partOf ControllerPackage.
                  Controller uses Java.
 
-* Links (for now only URLs are supported by the checker):		
+* Descriptive Link with URL or Filepath:
 
-		 JavaFile1 = "http://softlang.org".
-		 JavaFile1 = "http://softlang.org".
+                 MegaL = "http://softlang.org/megal".
+                 MegaL = "file://../docs/languageDescription.pdf".
+
+* Binding artifacts to existing resources with URL or Filepath:		
+
+		 JavaFile1 ~= "http://softlang.org/JavaFile1.java".
+		 JavaFile1 ~= "file://../org/softlang/JavaFile1.java".
 
 * Syntactic sugar in analogy to RDF Turtle syntax (';' as a sequence separator and '.' after any sequence):
 
          JavaFile1 : Artifact;
-             = "yourLink";
+             ~= "<pathToJavaFile1>";
              elementOf Java;
              manifestsAs File;
              hasRole Script.
