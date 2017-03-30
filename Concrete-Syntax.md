@@ -6,33 +6,33 @@ Anything has to be declared before it is used. Thus, the order of the statements
 
 * There exist several subtypes of entity. They define the kinds of entities that we want to talk about in our megamodels. A subtype can have further subtype, if there exists a primary classifier. In the case of languages, the primary classifier is the purpose of the language. 
 
-                 Artifact < Entity.
-                 ProgrammingLanguage < Language.
+         Artifact < Entity.
+         ProgrammingLanguage < Language.
 
 * Instantiation: 	
-
-		 Controller : Artifact.
-		 Java : ProgrammingLanguage.
+         
+         Controller : Artifact.
+         Java : ProgrammingLanguage.
 
 * Relation Declaration:
 
-		 partOf < Artifact # Artifact.
-		 uses < Artifact # Language.
+         partOf < Artifact # Artifact.
+         uses < Artifact # Language.
 
 * Relation Instantiation:	
 
-		 Controller partOf ControllerPackage.
-                 Controller uses Java.
+         Controller partOf ControllerPackage.
+         Controller uses Java.
 
 * Descriptive Link with URL or Filepath:
 
-                 MegaL = "http://softlang.org/megal".
-                 MegaL = "file://../docs/languageDescription.pdf".
+         MegaL = "http://softlang.org/megal".
+         MegaL = "file://../docs/languageDescription.pdf".
 
 * Binding artifacts to existing resources with URL or Filepath:		
 
-		 JavaFile1 ~= "http://softlang.org/JavaFile1.java".
-		 JavaFile1 ~= "file://../org/softlang/JavaFile1.java".
+         JavaFile1 ~= "http://softlang.org/JavaFile1.java".
+         JavaFile1 ~= "file://../org/softlang/JavaFile1.java".
 
 * Syntactic sugar in analogy to RDF Turtle syntax (';' as a sequence separator and '.' after any sequence):
 
