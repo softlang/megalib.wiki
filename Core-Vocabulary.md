@@ -1,5 +1,10 @@
 This page introduces the core types and relations. Every thing that we want to talk about is a conceptual instance of the type _Entity_. 
 
+## Technology
+With our megamodels we want to represent knowledge on the linguistic architecture of software. We are mainly concerned with software that is related to software engineering tasks. On the one hand we want to provide intel on reusable third party software that we denote as **Technology**. On the other hand we want to reuse that knowledge to be able to provide intel on a software system, thus, some system that evolved in a software engineering task (see [Knowledge Levels](Knowledge-Levels).
+
+For a detailled classification of systems, refer to the [Technology Classification](Technology-Classification).
+
 ## Language
 _Languages_ are sets composed of digital entities. The sets are defined by their concrete syntax, abstract syntax, well-formedness constraints and their semantics. Thus, we are only interested on those sets, where some defining artifact exists or where we know that a technology implements a function that has the capability of accepting and processing all digital entities in the language. We are not interested in talking about theoretical supersets holding elements of two languages.  
 
