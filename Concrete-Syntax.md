@@ -62,17 +62,17 @@ Anything has to be declared before it is used. Thus, the order of the statements
 * The modularization further supports the reuse of knowledge mentioned at [Knowledge Levels](Knowledge-Levels). The statement for a substitution is shown below. 
 
          import java.Jackson where{
-             [sampleCompany substitutes ?jsonFile,
-             companyJava substitutes ?javaClass,
-             companyObject substitutes ?model]
+             [sampleCompany / ?jsonFile,
+             companyJava / ?javaClass,
+             companyObject / ?model]
          }
 
 * Further, MegaLText supports context sensitive substitutions. In the example below, we relate to Django's facilitation for using MVC. Imagine, the module 'django.MVC' would state that in any Django application there is a model artifact and a view artifact. These two are consistent (or otherwise related). To go further, we want to model a scenario where there are two models _app1model_ and _app2model_ and two views _app2model_ and _app2view_. To avoid that the substitution process spits out a result in which _app1model_ would be consistent with _app2view_, we put each pair in a separate **substitution group**.
 
          import django.MVC where {
-           [app1model substitutes ?model,
-            app1view substitutes ?view];
+           [app1model / ?model,
+            app1view / ?view];
 
-           [app2model substitutes ?model,
-            app2view substitutes ?view]
+           [app2model / ?model,
+            app2view / ?view]
          }
