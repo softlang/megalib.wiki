@@ -38,7 +38,7 @@ Further, it could realize common _processes_ itself, such as parsing or serializ
 
         uses < System # AbstractProcess
 
-At last, it may realize certain conceptual constellations of artifacts that we call _Constructs_. The meaning of _Constructs_ goes beyond that of a _design pattern_. It does not only have implications on the structural relationship, but also on the functionality that is provided when following conceptual constructs.
+At last, it may realize common _language constructs_. It does not only have implications on the structural relationship, but also on the functionality that is provided when being used.
 
         uses < System # Construct
 
