@@ -23,7 +23,7 @@ A system may further implement a language such that it provides capabilities to 
 
 ### reuses
 
-In the utopia any kind of software you write is actually reused. An application you write would already reuse technology or other systems. Further, technologies may already reuse existing solutions in the form of other technologies. For example, Xtext reuses ANTLR underneath, but hides its complexities.
+In the utopia any kind of software you write is actually reused. An application you write would already reuse technology or other systems. Further, technologies may already reuse existing solutions in the form of other technologies. For example, Xtext reuses ANTLR.
 
         reuses < System # System
 
