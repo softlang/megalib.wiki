@@ -5,7 +5,7 @@ A software [**system**](https://en.wikipedia.org/wiki/Software_system) is the en
 1. **Application**: An [application](https://en.wikipedia.org/wiki/Application_software) is reusable in the sense of executing it in various contexts, e.g., Microsoft Office or any compiler.
 2. **Platform**: A [platform](https://en.wikipedia.org/wiki/Computing_platform) provides tool support for processing languages, e.g., the [Java platform](https://en.wikipedia.org/wiki/Java_(software_platform)).
 3. **Library**: A library contains reusable code that has to be called from ones own code, e.g., [Java Swing](https://en.wikipedia.org/wiki/Swing_(Java)) as a whole.
-4. **API**: An API provides an abstraction layer of another technology, e.g., [Java Swing's](https://en.wikipedia.org/wiki/Swing_(Java)) JFrame class is an API to GUI frames.
+4. **API**: An API provides an abstraction layer of another technology, e.g., [Java Swing's](https://en.wikipedia.org/wiki/Swing_(Java)) JFrame class is an interface to GUI frames.
 5. **Framework**: A [framework](https://en.wikipedia.org/wiki/Software_framework) is used to generate incomplete software, where specific functionality still has to be added by the user.
 6. **Plugin**: [Plugins](https://en.wikipedia.org/wiki/Plug-in_(computing)) may extend the functionality of an existing technology such that they are added as an integral part at a later point.
 7. **Service**: A service provides very specific reusable functionality in conforming to the [SOA](https://en.wikipedia.org/wiki/Service-oriented_architecture). It can be used by multiple clients. An example here can be found in [Scopevisio](https://www.scopevisio.com)'s architecture.
