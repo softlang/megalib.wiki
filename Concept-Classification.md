@@ -18,16 +18,16 @@ The following kinds of software concepts were identified up until now.
 ## Relations between Concepts
 
 * _Design Pattern_ and _Architectural Pattern_ provide structural relationships between structural conceptual parts or so called 'participants'. Such parts are essentially given a certain terminology that are essentially _Roles_. Thus, we can say that a role may be **_participantOf_** a design or architectural pattern, e.g., a model as defined in the context of MVC is participant of the MVC design pattern -- _MVCModel participantOf Model-View-Controller_.
-* Some concepts may only appear in the context of other more complex broad concepts. We speak of this kind of relation as a concept being an aspect of another.
+* Some concepts may only appear in the context of other more complex broad concepts. We speak of this kind of relation as a concept being an **aspect of** another.
   * A Role can be aspect of a programming domain, e.g., _Database aspectOf DatabaseProgramming_.
   * A Construct can be aspect of a programming domain, e.g., _Cluster aspectOf ClusterComputing_.
   * An AbstractProcess can be aspect of a programming domain, e.g., _Parsing aspectOf MetaProgramming_.
   * A Construct can be aspect of a paradigm, e.g., _Semaphore aspectOf ConcurrentProgramming_.
-* Several kinds of concepts can be further refined, such that a concept may be a more specific form of the other.
+* Several kinds of concepts can be further **refined**, such that a concept may be a more specific form of the other.
   * An abstract process can be refined, e.g., _EndogeneousTransformation refines Transformation_.
   * A construct can be refined, e.g., _DistributedFileSystem refines FileSystem_.
   * A paradigm can be refined, e.g., _AspectOrientedProgramming refines ObjectOrientedProgramming_.
   * A role can be refined, e.g., _AttributeGrammar refines Grammar_.
 * Two further kinds of refinement exist. Though, the refinement rather reduces a space for **ProgrammingDomain** and **TechnologySpace**.
-  * We speak of a programming domain refining another as a programming domain being a subdomain of another.
-  * We speak of a technology space refining another as one being a subspace of another.
+  * We speak of a programming domain refining another as a programming domain being a **subdomain of** another.
+  * We speak of a technology space refining another as one being a **subspace of** another.
