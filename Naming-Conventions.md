@@ -1,5 +1,6 @@
 If you want to write a technology model with MegaL we advise you to use the following naming conventions. 
 
+* Module names start with a capital letter.
 * You shouldn't use spaces or underscores in an entity's name and use camel-case instead. 
 * The symbol '.' must only be used when you want to emphasize a parthood relationship as follows: '`<composite>.<part>`', e.g., 'EMF.CodeGenerator'.
 * The name of instances of Language, Technology, System, ArchitecturalPattern, DesignPattern should use the original spelling.
