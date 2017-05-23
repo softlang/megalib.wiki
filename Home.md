@@ -1,8 +1,15 @@
-This project has three contributions. 
-* The first component is a Java program 'checker' that can be used to check the well-formedness of a .megal file.
-* The second component is a collection of illustrative megamodels as a set of .megal files in './models/'.
-* Further documentation on the MegaL language can be found in './docs'
-
+The project contributes a collection of illustrative megamodels as a set of .megal files in './models/'.
 
 Several students contributed to the collection:
 * Frederik Rüther
+* Nicolas Klee
+* Tobias M. Schmidt
+* Michael Kwidzinski
+* Benjamin Becker
+* Matthias Paul
+
+This project contains a tool chain: 
+* The first component is a 'checker' that can be used to parse and check the well-formedness of a .megal file.
+* The second component is a 'visualizer' that can be used to create a visual representation of a whole model.
+
+
