@@ -31,12 +31,12 @@ Anything has to be declared before it is used. Thus, the order of the statements
 
 * Binding artifacts to existing resources with URL or Filepath:		
 
-         JavaFile1 ~= "http://softlang.org/JavaFile1.java".
-         JavaFile1 ~= "file://../org/softlang/JavaFile1.java".
+         javaFile1 ~= "http://softlang.org/JavaFile1.java".
+         javaFile1 ~= "file://../org/softlang/JavaFile1.java".
 
 * Syntactic sugar in analogy to RDF Turtle syntax (';' as a sequence separator and '.' after any sequence):
 
-         JavaFile1 : Artifact;
+         javaFile1 : Artifact;
              ~= "<pathToJavaFile1>";
              elementOf Java;
              manifestsAs File;
@@ -50,9 +50,9 @@ Anything has to be declared before it is used. Thus, the order of the statements
 
 * Function Application:	
 
-		 functionA (JavaFile1) |-> (JavaFile2,JavaFile2).
-		 functionB (JavaFile2, JavaFile1) |-> (JavaFile1, JavaFile2).
-		 functionC (JavaFile2, JavaFile1) |-> JavaFile2.
+		 functionA (javaFile1) |-> (javaFile2,javaFile2).
+		 functionB (javaFile2, javaFile1) |-> (javaFile1, javaFile2).
+		 functionC (javaFile2, javaFile1) |-> javaFile2.
 
 ### Modularization
 	
