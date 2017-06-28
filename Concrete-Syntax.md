@@ -24,12 +24,12 @@ Anything has to be declared before it is used. Thus, the order of the statements
          Controller partOf ControllerPackage.
          Controller uses Java.
 
-* Descriptive Link with URL or Filepath:
+* Descriptive Link with URL or Filepath for further Reading:
 
          MegaL = "http://softlang.org/megal".
          MegaL = "file://../docs/languageDescription.pdf".
 
-* Binding artifacts to existing resources with URL or Filepath:		
+* Binding artifacts to where the modelled artifacts actually live:		
 
          javaFile1 ~= "http://softlang.org/JavaFile1.java".
          javaFile1 ~= "file://../org/softlang/JavaFile1.java".
