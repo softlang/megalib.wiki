@@ -8,9 +8,11 @@
     * [Technology][tc]
     * [Language][lc]
     * [Concept][cc]
-* Checker How To's
+* Checker Jar How To's
   * [Use Checker][uc]
   * [Load A Model Object][mo]
+* Checker Project How To's
+  * [Install, Build, Test, Run][Install-Build-Test-Run]
 * Guidelines
   * [How To Megamodel][htm]
   * [Naming Conventions][nc]
