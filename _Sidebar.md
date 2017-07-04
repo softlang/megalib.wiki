@@ -10,9 +10,11 @@
     * [Concept][cc]
 * Project How To's
   * [Install, Build, Test, Run][ibtr]
-  * Checker Jar How To's
+  * Checker Tool
     * [Use Checker][uc]
     * [Load A Model Object][mo]
+  * Visualizer Tool
+    * [Use Visualizer][uv]
 * Guidelines
   * [How To Megamodel][htm]
   * [Naming Conventions][nc]
@@ -22,6 +24,7 @@
 [wf]: Constraints
 [sem]: https://github.com/softlang/megalib/blob/master/docs/LanguageDescription.pdf
 [uc]: How-To-Use-The-Checker
+[uv]: How-To-Use-The-Visualizer
 [ibtr]: Install-Build-Test-Run
 [nc]: Naming-Conventions
 [mo]: How-To-Load-A-Model
