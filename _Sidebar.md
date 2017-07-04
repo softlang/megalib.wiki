@@ -12,7 +12,7 @@
   * [Use Checker][uc]
   * [Load A Model Object][mo]
 * Checker Project How To's
-  * [Install, Build, Test, Run]
+  * [Install, Build, Test, Run][ibtr]
 * Guidelines
   * [How To Megamodel][htm]
   * [Naming Conventions][nc]
@@ -22,6 +22,7 @@
 [wf]: Constraints
 [sem]: https://github.com/softlang/megalib/blob/master/docs/LanguageDescription.pdf
 [uc]: How-To-Use-The-Checker
+[ibtr]: Install-Build-Test-Run
 [nc]: Naming-Conventions
 [mo]: How-To-Load-A-Model
 [htm]: How-To-Megamodel
