@@ -12,7 +12,7 @@
   * [Use Checker][uc]
   * [Load A Model Object][mo]
 * Checker Project How To's
-  * [Install, Build, Test, Run][Install-Build-Test-Run]
+  * [Install, Build, Test, Run]
 * Guidelines
   * [How To Megamodel][htm]
   * [Naming Conventions][nc]
