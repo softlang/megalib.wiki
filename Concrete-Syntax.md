@@ -4,20 +4,26 @@ For a detailled syntax definition see the ANTLR grammar [Megalib.g4](https://git
 
 Anything has to be declared before it is used. Thus, the order of the statements plays a role in the technology model. At best, it is not necessary to declare new subtypes of _Entity_ or relations in a module, since the prelude holds the most general declarations.
 
+Further, any block of statements has to begin with a **block comment**.
+
+#### Type Level Statements
+
 * There exist several subtypes of entity. They define the kinds of entities that we want to talk about in our megamodels. A subtype can have further subtype, if there exists a primary classifier. In the case of languages, the primary classifier is the purpose of the language. 
 
          Artifact < Entity.
          ProgrammingLanguage < Language.
 
-* Instantiation: 	
-         
-         Controller : Artifact.
-         Java : ProgrammingLanguage.
-
 * Relation Declaration:
 
          partOf < Artifact # Artifact.
          uses < Artifact # Language.
+
+#### Instance Level Statements
+
+* Instantiation: 	
+         
+         Controller : Artifact.
+         Java : ProgrammingLanguage.
 
 * Relation Instantiation:	
 
