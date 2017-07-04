@@ -16,7 +16,7 @@
   * [Naming Conventions][nc]
 
 [home]: https://github.com/softlang/megalib/wiki/Project-Megalib
-[cs]: https://github.com/softlang/megalib/wiki/Concrete-Syntax
+[cs]: Concrete-Syntax
 [wf]: https://github.com/softlang/megalib/wiki/Constraints
 [sem]: https://github.com/softlang/megalib/blob/master/docs/LanguageDescription.pdf
 [uc]: https://github.com/softlang/megalib/wiki/How-To-Use-The-Checker
