@@ -15,16 +15,16 @@
   * [How To Megamodel][htm]
   * [Naming Conventions][nc]
 
-[home]: https://github.com/softlang/megalib/wiki/Project-Megalib
+[home]: Project-Megalib
 [cs]: Concrete-Syntax
-[wf]: https://github.com/softlang/megalib/wiki/Constraints
+[wf]: Constraints
 [sem]: https://github.com/softlang/megalib/blob/master/docs/LanguageDescription.pdf
-[uc]: https://github.com/softlang/megalib/wiki/How-To-Use-The-Checker
-[nc]: https://github.com/softlang/megalib/wiki/Naming-Conventions
-[mo]: https://github.com/softlang/megalib/wiki/How-To-Load-A-Model
-[htm]: https://github.com/softlang/megalib/wiki/How-To-Megamodel
-[lc]: https://github.com/softlang/megalib/wiki/Language-Classification
-[cc]: https://github.com/softlang/megalib/wiki/Concept-Classification
-[tc]: https://github.com/softlang/megalib/wiki/Technology-Classification
-[cv]: https://github.com/softlang/megalib/wiki/Core-Vocabulary
-[kl]: https://github.com/softlang/megalib/wiki/Knowledge-Levels
+[uc]: How-To-Use-The-Checker
+[nc]: Naming-Conventions
+[mo]: How-To-Load-A-Model
+[htm]: How-To-Megamodel
+[lc]: Language-Classification
+[cc]: Concept-Classification
+[tc]: Technology-Classification
+[cv]: Core-Vocabulary
+[kl]: Knowledge-Levels
