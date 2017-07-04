@@ -1,6 +1,6 @@
 * Install Java correctly.
 * Clone this repository.
-* Check a single model as follows:
+* Note that the common folder and the checker always have to be in the same parent folder. Check a single model as follows:
 	
          cd models
          java -jar "../checker/checker.jar" -f "django/DBSchema.megal"
