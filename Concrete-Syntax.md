@@ -4,7 +4,16 @@ For a detailled syntax definition see the ANTLR grammar [Megalib.g4](https://git
 
 Anything has to be declared before it is used. Thus, the order of the statements plays a role in the technology model. At best, it is not necessary to declare new subtypes of _Entity_ or relations in a module, since the prelude holds the most general declarations.
 
-Further, any block of statements has to begin with a **block comment**.
+#### Comments
+
+Further, any block of statements has to begin with a **block comment**. Type level statements begin with a simple block comment that only serves as a headline. Instance level statements begin with a block comment contain two annotation. The **@Description** marks the start of a headline. **@Rationale** serves the purpose of traceability. We use a rationale to raise transparency and traceability on where the information was mined that is modelled.
+
+    /*
+      @Description:
+        ANTLR is a "parser-generator". Thus, it is a framework used to generate parsers.
+      @Rationale:
+        See https://github.com/antlr/antlr4
+    */
 
 #### Type Level Statements
 
