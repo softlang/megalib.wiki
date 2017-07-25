@@ -21,4 +21,4 @@ At best, you can find tutorials that explain the technology along a showcase. Th
 - Always start with creating a simple .megal file. Use the checker from the start. It should help you in your progress as it suggests you what kind of information is still missing.
 - Try to work with the metrics report (COMING SOON). It helps you identify possible missing kinds of information and tries to point at missing connections.
 - Additionally, you may use the visualizer (COMING SOON) to explore your megamodel and the pretty printer (COMING SOON) to view the resulting literate format, e.g., as a slide-base presentation.
-- Any term that is used to denote a certain artifact should be introduced as a Role as soon as you find a single section or some article explaining this term. 
+- Any term that is used to denote a certain artifact should be introduced as a Role as soon as you find a section or some article defining this term. 
