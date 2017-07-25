@@ -1,5 +1,7 @@
 # Workflow
 
+(You should read "Knowledge Levels" first as it's fundamental for the workflow.)
+
 Select a reusable technology. From here on two ways are possible. First, you can start to megamodel by systematically analyzing technology usage in one to many applications. Second, you can start creating a megamodel by converting the existing documentation into a megamodel. Still, in the end you need to have showcase applications, where the aspects that you megamodel are demonstrated.
 
 ## Code-based megamodelling
