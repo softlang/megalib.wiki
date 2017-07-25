@@ -22,3 +22,4 @@ At best, you can find tutorials that explain the technology along a showcase. Th
 - Try to work with the metrics report (COMING SOON). It helps you identify possible missing kinds of information and tries to point at missing connections.
 - Additionally, you may use the visualizer (COMING SOON) to explore your megamodel and the pretty printer (COMING SOON) to view the resulting literate format, e.g., as a slide-base presentation.
 - Any term that is used to denote a certain artifact should be introduced as a Role as soon as you find a section or some article defining this term. 
+- Introducing subsets of languages only makes sense, if there exists a function whose domain or range is exactly the subset and not the more generic language.
