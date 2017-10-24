@@ -12,6 +12,7 @@
          java -jar "../visualizer/visualizer.jar" -f "antlr/CodeGeneration.megal" -t dot
 
 ## How to use the visual models
+* Open all .dot files with "GraphViz\bin\gvedit.exe"
 * The visual model give a hint at how many relationships should be in one block.
 * For now, only visualization as .dot files is supported. There may be more formats in the future, e.g., for yed.
 * Any suggestions on how to visualize which kind of elements are welcome. You may kindly post them as issues with the "enhancement" label.
