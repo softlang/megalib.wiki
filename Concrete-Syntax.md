@@ -51,10 +51,9 @@ Further, any block of statements has to begin with a **block comment**. Type lev
 
 * Syntactic sugar in analogy to RDF Turtle syntax (';' as a sequence separator and '.' after any sequence):
 
-         javaFile1 : Artifact;
+         javaFile1 : File;
              ~= "<pathToJavaFile1>";
              elementOf Java;
-             manifestsAs File;
              hasRole Script.
 
 * Function Declaration:	
