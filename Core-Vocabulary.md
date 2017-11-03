@@ -17,26 +17,25 @@ In _MegaL_ we are not only interested in digital entities. We focus on relating 
 The detailled classification is presented at [Concept Classification](Concept-Classification).
 
 ## Artifact
-An _Artifact_ is a digital entity classified by the following main properties. Every artifact is an element of exactly one language. An _Artifact_ can have a certain _role_ in a setting. 
+An _Artifact_ is a digital entity classified by the following main properties. Every artifact has a manifestation that is expressed by stating a concrete subtype. Every artifact is an element of exactly one language. An _Artifact_ can have a certain _role_ in a setting. 
 
       elementOf < Artifact # Language
-      manifestsAs < Artifact # Manifestation
       hasRole < Artifact # Role
 
 ### elementOf
 
 Every artifact is a member of a language. Membership can be verified by using either an implemented or formal acceptor for the language.
 
-### manifestsAs
+### Manifestation
 
 Every artifact has a manifestation. The kind of manifestation is one of the following:
 
-      Folder : Manifestation
-      File+ : Manifestation
-      File : Manifestation
-      Fragment : Manifestation
-
-      Transient : Manifestation
+      Folder < Artifact
+      File+ < Artifact
+      File < Artifact
+      Fragment < Artifact
+      Transient < Artifact
+      Transient+ < Artifact
 
 Most of them are self-explanatory. A folder is a known kind of file that might contain one to many files. Sometimes, it is necessary to talk about a set of files - see _File+_- such that not every file has to be modeled separately. This set of files may be additionaly located together with other files in the same folder making a link more complicated. A single file is composed of possibly multiple snippets or _fragments_. A special kind of manifestation is _Transient_. A transient manifestation implies that this digital entity exists temporarily in certain states of a use case.
 
