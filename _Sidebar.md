@@ -8,6 +8,7 @@
     * [Technology][tc]
     * [Language][lc]
     * [Concept][cc]
+    * [Substitution][subst]
 * Project How To's
   * [Install, Build, Test, Run][ibtr]
   * Checker Tool
@@ -34,3 +35,4 @@
 [tc]: Technology-Classification
 [cv]: Core-Vocabulary
 [kl]: Knowledge-Levels
+[subst]: Substitution
