@@ -1,5 +1,3 @@
-## Best Practice
-
 Any megamodel consists of multiple modules, where some key parts should exist.
 
 * The ontological classification is given in a "Core.megal" file that should be contained in the root of a megamodel folder.
