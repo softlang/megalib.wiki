@@ -12,5 +12,5 @@ Any megamodel consists of multiple modules, where some key parts should exist.
 
 * antlr.Core.megal contains ontological classification and gives a very broad overview.
 * antlr.demo.checker contains the linguistic architecture instance modules for megalib's checker.
-* antlr.demo.101antlr could for example contain the instance for a 101companies implementation.
+* antlr.demo.101antlr would contain the instance for a 101companies implementation.
 * antlr.demo.checker contains modules that have the same name as the modules from the linguistic architecture.
