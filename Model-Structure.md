@@ -1,4 +1,4 @@
-## Best Practice structure
+## Best Practice
 
 Any megamodel consists of multiple modules, where some key parts should exist.
 
