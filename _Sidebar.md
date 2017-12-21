@@ -18,6 +18,7 @@
     * [Use Visualizer][uv]
 * Guidelines
   * [How To Megamodel][htm]
+  * [Model Structure][ms]
   * [Naming Conventions][nc]
 
 [home]: Project-Megalib
@@ -30,6 +31,7 @@
 [nc]: Naming-Conventions
 [mo]: How-To-Load-A-Model
 [htm]: How-To-Megamodel
+[ms]: Model-Structure
 [lc]: Language-Classification
 [cc]: Concept-Classification
 [tc]: Technology-Classification
