@@ -9,7 +9,7 @@ Any megamodel consists of multiple modules, where some key parts should exist.
   * Suggested reading order that a reader can follow. Strive for machine readabability.
 
 ## Example
-<img src="https://github.com/softlang/megalib/blob/master/docs/MegaModelStructure.jpg" alt="func pic" />
+<img src="https://github.com/softlang/megalib/blob/master/docs/MegaModelStructure.JPG" alt="func pic" />
 
 * antlr.Core.megal contains ontological classification and gives a very broad overview.
 * antlr.demo.checker contains the linguistic architecture instance modules for megalib's checker.
