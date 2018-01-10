@@ -19,6 +19,6 @@ Any megamodel consists of multiple modules, where some key parts should exist.
 
 * antlr.Core (Always start with the Core to give a broad overview from the start.)
 * antlr.CodeGeneration
-...
+* ...
 * antlr.demo.checker.Core
 * antlr.demo.checker.CodeGeneration (It might be a good idea to keep the same reading order as for the abstract level.)
