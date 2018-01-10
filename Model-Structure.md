@@ -14,3 +14,11 @@ Any megamodel consists of multiple modules, where some key parts should exist.
 * antlr.demo.checker contains the linguistic architecture instance modules for megalib's checker.
 * antlr.demo.101antlr would contain the instance for a 101companies implementation.
 * antlr.demo.checker contains modules that have the same name as the modules from the linguistic architecture.
+
+### Suggested Reading Order
+
+* antlr.Core (Always start with the Core to give a broad overview from the start.)
+* antlr.CodeGeneration
+...
+* antlr.demo.checker.Core
+* antlr.demo.checker.CodeGeneration (It might be a good idea to keep the same reading order as for the abstract level.)
