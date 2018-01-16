@@ -34,4 +34,6 @@ To describe a concrete scenario we want to make use of the existing core knowled
           hasRole MdeMetamodel;
           partOf MegaLXtext.
 
-Instead we want to state in a new model that _MegalXtext substitutes ?EMFApp_ and _megalEcore substitutes ?schema_. Here, several features come into play: An abstract entity may have to be substituted by multiple concrete entities. Other times, we want to replace some placeholder by an already existing entity from the core vocabulary. In the future, we actually aim at the ability to copy and rebind relationships of existing concrete entities for optimal reuse of other scenarios.
+Instead we want to state in a new model that _MegalXtext substitutes ?EMFApp_ and _megalEcore substitutes ?schema_. Here, several features come into play: An abstract entity may have to be substituted by multiple concrete entities. Other times, we want to replace some placeholder by an already existing entity from the core vocabulary. 
+
+As a guideline, we suggest that there are no new placeholder at this level in the knowledge hierarchy, since we only want to show where the linguistic pattern can be found in the real world. Introducing abstract elements hints at a description for another technology, but the levels should not be confused here.
