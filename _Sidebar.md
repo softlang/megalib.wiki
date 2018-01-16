@@ -1,6 +1,5 @@
 # MegaL-Text
 * Language Description
-  * [Knowledge Levels][kl]
   * [Concrete Syntax][cs]
   * [Constraints][wf]
   * Semantics
@@ -17,8 +16,9 @@
   * Visualizer Tool
     * [Use Visualizer][uv]
 * Guidelines
-  * [How To Megamodel][htm]
+  * [Knowledge Levels][kl]
   * [Model Structure][ms]
+  * [How To Megamodel][htm]
   * [Naming Conventions][nc]
 
 [home]: Project-Megalib
