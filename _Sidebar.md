@@ -1,4 +1,9 @@
 # MegaL-Text
+* Guidelines
+  * [Knowledge Levels][kl]
+  * [Model Structure][ms]
+  * [How To Megamodel][htm]
+  * [Naming Conventions][nc]
 * Language Description
   * [Concrete Syntax][cs]
   * [Constraints][wf]
@@ -15,11 +20,6 @@
     * [Load A Model Object][mo]
   * Visualizer Tool
     * [Use Visualizer][uv]
-* Guidelines
-  * [Knowledge Levels][kl]
-  * [Model Structure][ms]
-  * [How To Megamodel][htm]
-  * [Naming Conventions][nc]
 
 [home]: Project-Megalib
 [cs]: Concrete-Syntax
