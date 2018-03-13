@@ -1,6 +1,4 @@
-# Workflow
-
-(You should read "Knowledge Levels" and "Model Structure" first as it's fundamental for the workflow.)
+**(You should read "Knowledge Levels" and "Model Structure" first as it's fundamental for the workflow.)**
 
 Select a reusable technology. From here on two ways are possible. 
 1. Systematically analyzing technology (API) usage in one to many applications. 
