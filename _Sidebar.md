@@ -1,5 +1,5 @@
 # MegaL-Text
-* Guidelines
+* How to Megamodel
   * [Knowledge Levels][kl]
   * [Model Structure][ms]
   * [Deriving Megamodels][htm]
