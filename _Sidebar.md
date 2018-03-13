@@ -2,7 +2,7 @@
 * Guidelines
   * [Knowledge Levels][kl]
   * [Model Structure][ms]
-  * [How To Megamodel][htm]
+  * [Deriving Megamodels][htm]
   * [Naming Conventions][nc]
 * Language Description
   * [Concrete Syntax][cs]
@@ -30,7 +30,7 @@
 [ibtr]: Install-Build-Test-Run
 [nc]: Naming-Conventions
 [mo]: How-To-Load-A-Model
-[htm]: How-To-Megamodel
+[htm]: Deriving-Megamodels
 [ms]: Model-Structure
 [lc]: Language-Classification
 [cc]: Concept-Classification
