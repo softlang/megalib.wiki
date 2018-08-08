@@ -1,4 +1,4 @@
-We do not intend to involve any kinds of natural languages into our technology models as this would make properties not verifyable in some cases. Every language we want to talk about is used in the context of software engineering and we can show that there either exists some artifact that defines it or some technology implements it. 
+We do not intend to involve any kinds of natural languages into our technology models as this would make properties more difficult to verify. Every language we want to talk about is used in the context of software engineering and we can show that there either exists some artifact that defines it or some technology that implements it. 
 
 <img src="https://github.com/softlang/megalib/blob/master/docs/LanguageClassification.png" alt="func pic"/>
 
