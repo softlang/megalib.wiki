@@ -12,7 +12,6 @@
     * [Technology][tc]
     * [Language][lc]
     * [Concept][cc]
-    * [Substitution][subst]
 * Project How To's
   * [Install, Build, Test, Run][ibtr]
   * Checker Tool
