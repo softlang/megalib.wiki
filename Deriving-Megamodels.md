@@ -1,17 +1,10 @@
 **(You should read "Knowledge Levels" and "Model Structure" first as it's fundamental for the workflow.)**
 
-Select a reusable technology. From here on two ways are possible. 
-1. Systematically analyzing technology (API) usage in one to many applications. 
-2. Convert existing documentation into a megamodel. 
+## Ingredients for Recovery
 
-## Code-based megamodelling
-Analyze how a technology is used in code.
-
-* Search for an application that uses the technology. At best, the application is a showcase. So, either the technology's documentation refers to it or the app is maintained in projects such as 101 [contributions](https://101wiki.softlang.org/search?q=&namespace%5Bname%5D=Contribution). 
-
-* Systematically identify different aspects of technology usage. For example, when using ANTLR different aspects come into play (see Model Structure). For any technology such aspects can be identified and should be explained in **separate .megal files**. Thus, a **separation of concerns** is emphasized.
-
-* At last, make sure that every aspect that you megamodel can be identified in any application that reuses the technology for this aspect. Thus, **reproducibility** is emphasized.
+Select a reusable technology that you want to analyze. From here on two types of resources are important. 
+* Derive technology knowledge from official documentation, e.g., books or official web documents. 
+* Systematically analyze technology (API) usage in one to many applications. 
 
 ## Documentation-based megamodelling
 
@@ -25,6 +18,16 @@ Megamodelling only based on documentation and no showcase is tough as most of th
 * You should download the documentation as .pdf format and annotate your pdf(s) files. 
   * Use highlighting and use colors for different types of entities (e.g., blue for artifacts, yellow for concepts, green for languages, etc.).
   * Make sure for functions and artifacts that you can differentiate between entities that you include in your megamodel and those that you do not include.
+
+
+## Code-based megamodelling
+Analyze how a technology is used in code.
+
+* Search for an application that uses the technology. At best, the application is a showcase. So, either the technology's documentation refers to it or the app is maintained in projects such as 101 [contributions](https://101wiki.softlang.org/search?q=&namespace%5Bname%5D=Contribution). 
+
+* Systematically identify different aspects of technology usage. For example, when using ANTLR different aspects come into play (see Model Structure). For any technology such aspects can be identified and should be explained in **separate .megal files**. Thus, a **separation of concerns** is emphasized.
+
+* At last, make sure that every aspect that you megamodel can be identified in any application that reuses the technology for this aspect. Thus, **reproducibility** is emphasized.
 
 ## Tips
 
