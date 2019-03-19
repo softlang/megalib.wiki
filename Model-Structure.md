@@ -1,6 +1,7 @@
 Any megamodel consists of multiple modules, where some key parts should exist.
 
 * The ontological classification is given in a "Core.megal" file that should be contained in the root of a megamodel folder.
+* Very general statements on an application using the technology are stated in an "App.megal" file that should be contained in the root of a megamodel folder.
 * Linguistic architecture instances should be maintained in a "demo" folder that contains subfolders for every instance.
 * The instances should be structured in the same way as the modules of the linguistic architecture.
 * A Readme should offer two kinds of information:
